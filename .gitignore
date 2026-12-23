@@ -1,0 +1,21 @@
+# Logs
+*.log
+**/*.log
+*.log.*
+**/*.log.*
+train.pid
+
+# Training outputs
+runs/
+**/runs/
+runs_*/
+**/runs_*/
+
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+eval_results/
+
